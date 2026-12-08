@@ -48,7 +48,7 @@
         "cs": "vendor/bin/php-cs-fixer fix",
         "cs-dry-run": "vendor/bin/php-cs-fixer fix --dry-run",
         "phpstan": "vendor/bin/phpstan analyse -c phpstan.neon -vvv",
-        "phpunit": "vendor/bin/phpunit",
+        "phpunit": "vendor/bin/phpunit --display-deprecations",
         "phpunit-with-coverage": "vendor/bin/phpunit --coverage-text"
     }
 }
