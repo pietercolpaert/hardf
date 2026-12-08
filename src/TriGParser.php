@@ -1639,6 +1639,7 @@ class TriGParser
             }
             // Without explicit quantifiers, map entities to a quantified entity
             if (!$this->explicitQuantifiers) {
+                $entity = $entity ?? '';
                 $this->quantified[$entity] = $this->quantifiedPrefix.$this->blankNodeCount++;
             } else {
                 // With explicit quantifiers, output the reified quantifier
